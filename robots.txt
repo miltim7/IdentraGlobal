@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://identra.kz/sitemap.xml
+Sitemap: https://identra.ae/sitemap.xml
