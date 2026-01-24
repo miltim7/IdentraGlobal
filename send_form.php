@@ -107,7 +107,7 @@ function generateEmailBody($data) {
 $result = sendEmail($input);
 
 if ($result['success']) {
-    echo json_encode(['success' => true, 'message' => 'Заявка успешно отправлена']);
+    echo json_encode(['success' => true, 'message' => 'Your request has been successfully submitted!']);
 } else {
     http_response_code(500);
     echo json_encode(['success' => false, 'message' => $result['message']]);
